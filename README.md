@@ -1,2 +1,1 @@
-# jnkjnjnjn
-kjkj kj
+print "hello world"
